@@ -22,5 +22,3 @@
 </svg>
     </clipboard-copy>
   </div></div>
-<p>For OctoPrint users, your <code>GCODE Scripts</code> configuration should look something like this:</p>
-<p><img src="[images/octoprint_scripts.png](view-source:https://github.com/Desuuuu/DGUS-reloaded-Klipper/wiki/images/octoprint_scripts.png)" alt="OctoPrint scripts"></p>
